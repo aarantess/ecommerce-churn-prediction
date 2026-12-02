@@ -1,0 +1,41 @@
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Cache dos testes
+.pytest_cache/
+
+# Configurações locais
+.vscode/
+.idea/
+
+# Variáveis de ambiente e credenciais
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários
+*.log
+.DS_Store
+Thumbs.db
+
+# Base de dados disponibilizada para fins acadêmicos
+data/ecommerce_churn.csv
+
+
+# Notebook original com resultados das análises
+data/notebooks/01_analise_exploratoria.ipynb
+
+
+# Modelo treinado com base acadêmica
+models/modelo_churn.joblib

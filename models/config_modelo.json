@@ -1,0 +1,27 @@
+{
+    "modelo": "RandomForestClassifier",
+    "max_depth": 20,
+    "threshold": 0.35,
+    "custo_falso_positivo": 20,
+    "custo_falso_negativo": 200,
+    "variaveis_entrada": [
+        "Tenure",
+        "PreferredLoginDevice",
+        "CityTier",
+        "WarehouseToHome",
+        "PreferredPaymentMode",
+        "Gender",
+        "HourSpendOnApp",
+        "NumberOfDeviceRegistered",
+        "PreferedOrderCat",
+        "SatisfactionScore",
+        "MaritalStatus",
+        "NumberOfAddress",
+        "Complain",
+        "OrderAmountHikeFromlastYear",
+        "CouponUsed",
+        "OrderCount",
+        "DaySinceLastOrder",
+        "CashbackAmount"
+    ]
+}
